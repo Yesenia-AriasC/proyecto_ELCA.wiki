@@ -1,4 +1,4 @@
-# Estudios similares:
+# Estudios similares
 
 ACM:
 
